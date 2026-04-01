@@ -1,0 +1,41 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< com.school:School_Management >--------------------
+[INFO] Building School_Management 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.4.0:clean (default-clean) @ School_Management ---
+[INFO] Deleting C:\Users\user\Downloads\School_Management\School_Management\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ School_Management ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ School_Management ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 60 source files with javac [debug parameters release 21] to target\classes
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /C:/Users/user/Downloads/School_Management/School_Management/src/main/java/com/school/School_Management/security/JwtAuthenticationFilter.java:[19,2] cannot find symbol
+  symbol: class RequiredArgsConstructor
+[INFO] 1 error
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  27.339 s
+[INFO] Finished at: 2026-03-12T17:14:06+07:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile (default-compile) on project School_Management: Compilation failure
+[ERROR] /C:/Users/user/Downloads/School_Management/School_Management/src/main/java/com/school/School_Management/security/JwtAuthenticationFilter.java:[19,2] cannot find symbol
+[ERROR]   symbol: class RequiredArgsConstructor
+[ERROR] 
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
